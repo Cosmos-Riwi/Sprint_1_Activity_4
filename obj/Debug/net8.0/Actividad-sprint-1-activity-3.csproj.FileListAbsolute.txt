@@ -1,0 +1,14 @@
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/bin/Debug/net8.0/Actividad-sprint-1-activity-3
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/bin/Debug/net8.0/Actividad-sprint-1-activity-3.deps.json
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/bin/Debug/net8.0/Actividad-sprint-1-activity-3.runtimeconfig.json
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/bin/Debug/net8.0/Actividad-sprint-1-activity-3.dll
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/bin/Debug/net8.0/Actividad-sprint-1-activity-3.pdb
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/obj/Debug/net8.0/Actividad-sprint-1-activity-3.GeneratedMSBuildEditorConfig.editorconfig
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/obj/Debug/net8.0/Actividad-sprint-1-activity-3.AssemblyInfoInputs.cache
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/obj/Debug/net8.0/Actividad-sprint-1-activity-3.AssemblyInfo.cs
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/obj/Debug/net8.0/Actividad-sprint-1-activity-3.csproj.CoreCompileInputs.cache
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/obj/Debug/net8.0/Actividad-sprint-1-activity-3.dll
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/obj/Debug/net8.0/refint/Actividad-sprint-1-activity-3.dll
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/obj/Debug/net8.0/Actividad-sprint-1-activity-3.pdb
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/obj/Debug/net8.0/Actividad-sprint-1-activity-3.genruntimeconfig.cache
+/home/c-sharp/Escritorio/Actividad-sprint-1-activity-3/obj/Debug/net8.0/ref/Actividad-sprint-1-activity-3.dll
